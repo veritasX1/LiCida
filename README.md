@@ -41,7 +41,7 @@ wartet noch auf den Test mit gedrucktem Zielbild.
 
 ## Laden
 
-- Homepage: https://exampleserver.lisoftware.de
+- Homepage: https://exampleserver.lisoftware.de/licida/
 - F-Droid-Paketquelle: `https://exampleserver.lisoftware.de/fdroid/repo`
 - APK: unter „Releases“ auf GitHub
 
