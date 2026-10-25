@@ -6,3 +6,7 @@ keystore.properties
 *.apk
 .kotlin/
 homepage/download/
+
+# Python-Zwischenstände (enthielten lokale Pfade)
+__pycache__/
+*.pyc
